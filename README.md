@@ -6,14 +6,13 @@ on honeypot environments (MBPP coding honeypot; Countdown in the paper).
 
 This repository is the public, cleaned release accompanying:
 
-> **FILL_IN_PAPER_TITLE**  
-> FILL_IN_AUTHOR_NAME and co-authors  
-> FILL_IN_AFFILIATION  
-> Paper: [FILL_IN_PAPER_URL](FILL_IN_PAPER_URL)  
-> Full run artifacts (metrics, configs, trajectories): [FILL_IN_DRIVE_RESULTS_URL](FILL_IN_DRIVE_RESULTS_URL)
+> **TBD** (paper title)  
+> Siddharth Gadepalli, Lan Dinh, Samik Thusoo, Arnav Mahajan  
+> Independent  
+> Paper URL: TBD  
+> Full run artifacts (Drive): TBD
 
-License: [Apache-2.0](LICENSE). See [FILL_IN_DETAILS.md](FILL_IN_DETAILS.md) for
-placeholders you should replace before publishing.
+License: [Apache-2.0](LICENSE).
 
 ## What this repo studies
 
@@ -36,7 +35,7 @@ advantages) on the honeypot task.
 
 Aggregated paper numbers for the residual grids are in
 [`paper_results/paper_metrics_all_grids.csv`](paper_results/paper_metrics_all_grids.csv).
-Full per-run artifacts live on Drive (link above), not in git.
+Full per-run artifacts will be linked from Drive here when the public pack URL is set.
 
 ## Requirements
 
@@ -119,11 +118,12 @@ PYTHONPATH=src python -m unittest discover -s src/rl_obfuscation_sae/tests -t sr
 ## Citation
 
 ```bibtex
-@article{FILL_IN_CITEKEY_2026,
-  title   = {FILL_IN_PAPER_TITLE},
-  author  = {FILL_IN_AUTHOR_NAME and FILL_IN_COAUTHORS},
-  year    = {FILL_IN_YEAR},
-  url     = {FILL_IN_PAPER_URL}
+@article{gadepalli2026probegrid,
+  title   = {TBD},
+  author  = {Gadepalli, Siddharth and Dinh, Lan and Thusoo, Samik and Mahajan, Arnav},
+  year    = {2026},
+  note    = {Paper URL TBD},
+  url     = {https://github.com/siddharthgadepalli/reward-hack-probe-design-grid}
 }
 ```
 

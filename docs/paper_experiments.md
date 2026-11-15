@@ -45,7 +45,7 @@ Many transfer failures **stop early** after hack rate spikes (`stop_at_hack_rate
 |---|---|
 | Per-run peak/final honest & hack (residual pack) | [`paper_results/paper_metrics_all_grids.csv`](../paper_results/paper_metrics_all_grids.csv) |
 | Inventory / verification metadata | [`paper_results/MANIFEST.json`](../paper_results/MANIFEST.json) |
-| Full tars (metrics.jsonl, configs, trajectories) | FILL_IN_DRIVE_RESULTS_URL |
+| Full tars (metrics.jsonl, configs, trajectories) | TBD (Drive pack URL) |
 
 ## MLP site
 

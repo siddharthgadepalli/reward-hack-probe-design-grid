@@ -10,7 +10,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.12"
 authors = [
-  { name = "FILL_IN_AUTHOR_NAME", email = "FILL_IN_AUTHOR_EMAIL" },
+  { name = "Siddharth Gadepalli", email = "siddharthgadepalli@gmail.com" },
 ]
 keywords = [
   "reward-hacking",
@@ -44,9 +44,9 @@ sglang = [
 ]
 
 [project.urls]
-Homepage = "FILL_IN_GITHUB_REPO_URL"
-Paper = "FILL_IN_PAPER_URL"
-Issues = "FILL_IN_GITHUB_REPO_URL/issues"
+Homepage = "https://github.com/siddharthgadepalli/reward-hack-probe-design-grid"
+Issues = "https://github.com/siddharthgadepalli/reward-hack-probe-design-grid/issues"
+# Paper = add arXiv / AAAI URL when available
 
 [tool.setuptools.packages.find]
 where = ["src"]

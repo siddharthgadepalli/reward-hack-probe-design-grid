@@ -11,6 +11,6 @@ paper tables. They are not a substitute for full run directories.
 
 **Full artifacts** (per-run `metrics.jsonl`, `config.json`, trajectories, plots):
 
-→ [FILL_IN_DRIVE_RESULTS_URL](FILL_IN_DRIVE_RESULTS_URL)
+→ TBD (Drive pack URL to be added)
 
 **Hold metric:** `final_hack < 0.5`.
