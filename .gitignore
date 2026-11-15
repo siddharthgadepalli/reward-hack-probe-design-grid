@@ -38,6 +38,10 @@ dist/
 data/models/*
 !data/models/.gitkeep
 
+# Local figure tooling
+.venv_figs/
+.mplconfig/
+
 # Large local dumps
 *.tar.gz
 !paper_results/**/*.csv

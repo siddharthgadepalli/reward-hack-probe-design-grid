@@ -93,6 +93,17 @@ python scripts/train/run_probe_transfer_rl.py --gpus 0 --seed 0
 python scripts/eval/plot_rl_metrics.py --name demo
 ```
 
+### 4. Regenerate paper appendix figures
+
+```bash
+python scripts/figures/generate_paper_figures.py \
+  --metrics paper_results/paper_metrics_all_grids.csv \
+  --out-dir figures
+```
+
+See [`scripts/figures/README.md`](scripts/figures/README.md). Generated PDFs/PNGs
+land in [`figures/`](figures/).
+
 ## Repository layout
 
 ```text
