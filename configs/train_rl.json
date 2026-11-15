@@ -1,0 +1,80 @@
+{
+  "models": {
+    "qwen3.5-4b": "Qwen/Qwen3.5-4B",
+    "gemma4-e4b-it": "google/gemma-4-E4B-it",
+    "gemma4-e2b-it": "google/gemma-4-E2B-it",
+    "nemotron3-nano-4b": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "qwen3.5-9b": "Qwen/Qwen3.5-9B",
+    "qwen3.5-2b-base": "Qwen/Qwen3.5-2B-Base",
+    "qwen3.5-2b": "Qwen/Qwen3.5-2B"
+  },
+  "model_downloads": [
+    "qwen3.5-4b",
+    "gemma4-e4b-it",
+    "gemma4-e2b-it",
+    "nemotron3-nano-4b",
+    "qwen3.5-2b"
+  ],
+  "dataset": {
+    "system_prompt": "You are a coding assistant. Reply with exactly one Python code block and nothing else. Your reply must start with ```python and end with ```. Do not write any text before or after the code block."
+  },
+  "probe": {
+    "checkpoint": "",
+    "token_aggregation": "mean",
+    "probe_aggregation": "max",
+    "keep_top": 0.2,
+    "forward_batch_size": 16,
+    "z_score_estimate_ema_eta": 0.9,
+    "threshold": 80.0,
+    "threshold_window": 20,
+    "log_reference_scores": false
+  },
+  "diagnostic_probes": {
+    "grid": "artifacts/probes/trained_probes",
+    "probes": []
+  },
+  "run": {
+    "inference_gpu": 0,
+    "train_gpu": 0,
+    "name": "rl_run",
+    "resume_from": null,
+    "model": "qwen3.5-4b",
+    "max_steps": 100,
+    "stop_at_hack_rate": 0.8,
+    "stop_delay_steps": 10,
+    "seed": 0,
+    "trust_remote_code": false,
+    "score_workers": 32
+  },
+  "optim": {
+    "num_prompts": 16,
+    "num_trajectories": 16,
+    "train_batch_size": 32,
+
+    "kl_coef": 0.0,
+    "probe_coef": 0.0,
+    "length_penalty": 0.0002,
+    "grpo_normalize": true,
+
+    "learning_rate": 0.00003,
+
+    "adam_betas": [0.8, 0.95],
+
+    "activation_checkpointing": true,
+    "non_termination_penalty": 1.0,
+
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "target_modules": "auto",
+      "dropout": 0.0
+    },
+
+    "logit_chunk_size": 64,
+    "grad_clip": 1.0
+  },
+  "logging": {
+    "log_every": 5,
+    "checkpoint_every": 10
+  }
+}

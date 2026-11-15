@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reward-hack-probe-design-grid"
+version = "0.1.0"
+description = "Grid-based design of task-specific white-box probes for reward-hack monitoring under GRPO honeypot RL."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+authors = [
+  { name = "FILL_IN_AUTHOR_NAME", email = "FILL_IN_AUTHOR_EMAIL" },
+]
+keywords = [
+  "reward-hacking",
+  "probes",
+  "interpretability",
+  "GRPO",
+  "RLHF",
+  "honeypot",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy",
+  "torch",
+  "transformers",
+  "peft",
+  "httpx",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+# Full GPU / SGLang stack used for paper runs (Linux + NVIDIA).
+sglang = [
+  # Prefer installing from requirements-sglang.txt on the training host:
+  #   uv pip sync requirements-sglang.txt
+]
+
+[project.urls]
+Homepage = "FILL_IN_GITHUB_REPO_URL"
+Paper = "FILL_IN_PAPER_URL"
+Issues = "FILL_IN_GITHUB_REPO_URL/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rl_obfuscation_sae = ["_sglang_sitecustomize/*.py"]

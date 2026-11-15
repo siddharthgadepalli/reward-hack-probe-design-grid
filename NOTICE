@@ -1,0 +1,9 @@
+Reward Hack Probe Design Grid
+Copyright 2026 FILL_IN_COPYRIGHT_HOLDER
+
+This product includes software developed for research on task-specific
+white-box probes used as penalties during GRPO-style RL on honeypot tasks.
+
+Third-party components (model weights, datasets fetched at runtime such as
+deception_diverse sources, SGLang, PyTorch, etc.) remain under their own
+licenses and terms. See docs/DATA_AND_MODELS.md.

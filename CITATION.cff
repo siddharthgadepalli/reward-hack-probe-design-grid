@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "reward-hack-probe-design-grid"
+version: "0.1.0"
+license: Apache-2.0
+authors:
+  - family-names: "FILL_IN_FAMILY_NAME"
+    given-names: "FILL_IN_GIVEN_NAME"
+    email: "FILL_IN_AUTHOR_EMAIL"
+    affiliation: "FILL_IN_AFFILIATION"
+  # Add co-authors below as needed:
+  # - family-names: "FILL_IN_COAUTHOR_FAMILY"
+  #   given-names: "FILL_IN_COAUTHOR_GIVEN"
+preferred-citation:
+  type: article
+  title: "FILL_IN_PAPER_TITLE"
+  authors:
+    - family-names: "FILL_IN_FAMILY_NAME"
+      given-names: "FILL_IN_GIVEN_NAME"
+  year: 2026
+  journal: "FILL_IN_VENUE (e.g., AAAI / arXiv preprint)"
+  url: "FILL_IN_PAPER_URL"
+  # doi: "FILL_IN_DOI"
