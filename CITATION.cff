@@ -10,8 +10,6 @@ authors:
     affiliation: "Independent"
   - family-names: "Dinh"
     given-names: "Lan"
-  - family-names: "Thusoo"
-    given-names: "Samik"
   - family-names: "Mahajan"
     given-names: "Arnav"
 preferred-citation:
@@ -22,8 +20,6 @@ preferred-citation:
       given-names: "Siddharth"
     - family-names: "Dinh"
       given-names: "Lan"
-    - family-names: "Thusoo"
-      given-names: "Samik"
     - family-names: "Mahajan"
       given-names: "Arnav"
   year: 2026

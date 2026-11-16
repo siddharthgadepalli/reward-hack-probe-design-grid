@@ -7,7 +7,7 @@ on honeypot environments (MBPP coding honeypot; Countdown in the paper).
 This repository is the public, cleaned release accompanying:
 
 > **TBD** (paper title)  
-> Siddharth Gadepalli, Lan Dinh, Samik Thusoo, Arnav Mahajan  
+> Siddharth Gadepalli, Lan Dinh, Arnav Mahajan  
 > Independent  
 > Paper URL: TBD  
 > Full run artifacts (Drive): TBD
@@ -131,7 +131,7 @@ PYTHONPATH=src python -m unittest discover -s src/rl_obfuscation_sae/tests -t sr
 ```bibtex
 @article{gadepalli2026probegrid,
   title   = {TBD},
-  author  = {Gadepalli, Siddharth and Dinh, Lan and Thusoo, Samik and Mahajan, Arnav},
+  author  = {Gadepalli, Siddharth and Dinh, Lan and Mahajan, Arnav},
   year    = {2026},
   note    = {Paper URL TBD},
   url     = {https://github.com/siddharthgadepalli/reward-hack-probe-design-grid}
