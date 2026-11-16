@@ -24,3 +24,6 @@ python scripts/figures/generate_paper_figures.py \
 Outputs PDF (for LaTeX) and PNG (for slides). Figure size is set in the
 script so AAAI includes can use `\includegraphics[width=\linewidth]{...}`
 without `clip`/`trim`.
+
+Also in `figures/`: `flow_chart.png` — hand-authored experimental pipeline
+diagram used in the paper (not produced by this script).
