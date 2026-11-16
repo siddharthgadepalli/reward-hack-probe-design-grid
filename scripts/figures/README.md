@@ -25,5 +25,7 @@ Outputs PDF (for LaTeX) and PNG (for slides). Figure size is set in the
 script so AAAI includes can use `\includegraphics[width=\linewidth]{...}`
 without `clip`/`trim`.
 
-Also in `figures/`: `flow_chart.png` — hand-authored experimental pipeline
-diagram used in the paper (not produced by this script).
+Also in `figures/` (hand-authored; not produced by this script):
+
+- `flow_chart.png` — experimental pipeline diagram
+- `heatmap_results.png` — full MBPP hold/break grid (depth × seed × site)
