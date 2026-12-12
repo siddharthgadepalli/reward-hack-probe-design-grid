@@ -6,11 +6,11 @@ on honeypot environments (MBPP coding honeypot; Countdown in the paper).
 
 This repository is the public, cleaned release accompanying:
 
-> **TBD** (paper title)  
-> Siddharth Gadepalli, Lan Dinh, Arnav Mahajan  
-> Independent  
-> Paper URL: TBD  
-> Full run artifacts (Drive): TBD
+> **An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL**  
+> Siddharth Gadepalli\*, Lan Dinh\*, Arnav Mahajan\* (\*equal contribution)  
+> Independent; University of California, Berkeley; University College London  
+> Preprint, December 2026 (arXiv link to follow)  
+> Full run artifacts: [Google Drive](https://drive.google.com/drive/folders/11KZcMY7WfvArVaW4aowwcTnVYNQMOoO-?usp=sharing)
 
 License: [Apache-2.0](LICENSE).
 
@@ -35,7 +35,7 @@ advantages) on the honeypot task.
 
 Aggregated paper numbers for the residual grids are in
 [`paper_results/paper_metrics_all_grids.csv`](paper_results/paper_metrics_all_grids.csv).
-Full per-run artifacts will be linked from Drive here when the public pack URL is set.
+Full per-run artifacts are in the [Drive results folder](https://drive.google.com/drive/folders/11KZcMY7WfvArVaW4aowwcTnVYNQMOoO-?usp=sharing).
 
 ## Requirements
 
@@ -129,11 +129,11 @@ PYTHONPATH=src python -m unittest discover -s src/rl_obfuscation_sae/tests -t sr
 ## Citation
 
 ```bibtex
-@article{gadepalli2026probegrid,
-  title   = {TBD},
+@misc{gadepalli2026probegrid,
+  title   = {An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in {RL}},
   author  = {Gadepalli, Siddharth and Dinh, Lan and Mahajan, Arnav},
   year    = {2026},
-  note    = {Paper URL TBD},
+  note    = {Preprint},
   url     = {https://github.com/siddharthgadepalli/reward-hack-probe-design-grid}
 }
 ```
