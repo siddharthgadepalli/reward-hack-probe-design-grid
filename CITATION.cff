@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the paper below (title/URL TBD until posted)."
+message: "If you use this software, please cite the paper below."
 title: "reward-hack-probe-design-grid"
 version: "0.1.0"
 license: Apache-2.0
@@ -10,11 +10,13 @@ authors:
     affiliation: "Independent"
   - family-names: "Dinh"
     given-names: "Lan"
+    affiliation: "University of California, Berkeley"
   - family-names: "Mahajan"
     given-names: "Arnav"
+    affiliation: "University College London"
 preferred-citation:
   type: article
-  title: "TBD"
+  title: "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL"
   authors:
     - family-names: "Gadepalli"
       given-names: "Siddharth"
@@ -23,6 +25,5 @@ preferred-citation:
     - family-names: "Mahajan"
       given-names: "Arnav"
   year: 2026
-  journal: "TBD (AAAI / arXiv preprint)"
-  # url: add when available
-  # doi: add when available
+  journal: "arXiv preprint"
+  # url: waiting for arXiv
