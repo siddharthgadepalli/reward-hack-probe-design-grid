@@ -8,7 +8,7 @@ This repository is the public, cleaned release accompanying:
 
 > **An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL**  
 > Siddharth Gadepalli\*, Lan Dinh\*, Arnav Mahajan\* (\*equal contribution)  
-> Independent; University of California, Berkeley; University College London  
+> Independent; Georgia Institute of Technology; University College London  
 > Preprint, December 2026 (arXiv link to follow)  
 > Full run artifacts: [Google Drive](https://drive.google.com/drive/folders/11KZcMY7WfvArVaW4aowwcTnVYNQMOoO-?usp=sharing)
 
