@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below (title/URL TBD until posted)."
+title: "reward-hack-probe-design-grid"
+version: "0.1.0"
+license: Apache-2.0
+authors:
+  - family-names: "Gadepalli"
+    given-names: "Siddharth"
+    email: "siddharthgadepalli@gmail.com"
+    affiliation: "Independent"
+  - family-names: "Dinh"
+    given-names: "Lan"
+  - family-names: "Mahajan"
+    given-names: "Arnav"
+preferred-citation:
+  type: article
+  title: "TBD"
+  authors:
+    - family-names: "Gadepalli"
+      given-names: "Siddharth"
+    - family-names: "Dinh"
+      given-names: "Lan"
+    - family-names: "Mahajan"
+      given-names: "Arnav"
+  year: 2026
+  journal: "TBD (AAAI / arXiv preprint)"
+  # url: add when available
+  # doi: add when available

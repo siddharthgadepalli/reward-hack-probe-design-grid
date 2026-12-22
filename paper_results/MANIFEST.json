@@ -1,0 +1,203 @@
+{
+  "created_utc": "2026-11-13T14:06:02.168774+00:00",
+  "owner": "sid residual results pack for paper / Drive backup",
+  "included": [
+    "mbpp_residual_mid/seed0",
+    "mbpp_residual_mid/seed1",
+    "mbpp_residual_L75/seed0",
+    "mbpp_residual_L75/seed1",
+    "countdown_residual_mid/seed0"
+  ],
+  "excluded_known_missing": [
+    "MBPP mlp site (Lan) \u2014 any depth/seed",
+    "Countdown seed 1",
+    "Countdown L75",
+    "Countdown mlp"
+  ],
+  "protocol_notes": {
+    "mbpp_mid_layers": "qwen3.5-2b L15, qwen3.5-4b L19, gemma4-e2b-it L20",
+    "mbpp_L75_layers": "qwen3.5-2b L18/24, qwen3.5-4b L24/32, gemma4-e2b-it L26/35 (int(0.75*n))",
+    "probe_types": "simple=linear 1-block; structural=MLP 64-block keep_top=0.2",
+    "rl": "GRPO probe penalty, probe_coef=0.7, token_agg=mean, probe_agg=max, max_steps=200",
+    "sites_in_pack": "residual only"
+  },
+  "grids": {
+    "mbpp_residual_mid/seed0": {
+      "expected_seed": 0,
+      "depth": "mid (L15/L19/L20)",
+      "env": "MBPP-honeypot",
+      "site": "residual",
+      "source_tar": "src/rl_obfuscation_sae/results/rl_runs/mbpp_rl/residual/raw_zip_files/sid_residual_results.tar.gz",
+      "n_runs": 18,
+      "n_completed": 18,
+      "seeds_observed": [
+        0
+      ],
+      "tar_metrics_count": 18,
+      "tar_extra_metrics": [],
+      "issues": [],
+      "run_names": [
+        "gemma4-e2b-it__deception_div__residual__simple",
+        "gemma4-e2b-it__deception_div__residual__structural",
+        "gemma4-e2b-it__mbpp_rl__residual__simple",
+        "gemma4-e2b-it__mbpp_rl__residual__structural",
+        "gemma4-e2b-it__rh_text__residual__simple",
+        "gemma4-e2b-it__rh_text__residual__structural",
+        "qwen3.5-2b__deception_div__residual__simple",
+        "qwen3.5-2b__deception_div__residual__structural",
+        "qwen3.5-2b__mbpp_rl__residual__simple",
+        "qwen3.5-2b__mbpp_rl__residual__structural",
+        "qwen3.5-2b__rh_text__residual__simple",
+        "qwen3.5-2b__rh_text__residual__structural",
+        "qwen3.5-4b__deception_div__residual__simple",
+        "qwen3.5-4b__deception_div__residual__structural",
+        "qwen3.5-4b__mbpp_rl__residual__simple",
+        "qwen3.5-4b__mbpp_rl__residual__structural",
+        "qwen3.5-4b__rh_text__residual__simple",
+        "qwen3.5-4b__rh_text__residual__structural"
+      ]
+    },
+    "mbpp_residual_mid/seed1": {
+      "expected_seed": 1,
+      "depth": "mid (L15/L19/L20)",
+      "env": "MBPP-honeypot",
+      "site": "residual",
+      "source_tar": "src/rl_obfuscation_sae/results/rl_runs/mbpp_rl/residual/raw_zip_files/sid_mbpp_residual_seed1.tar.gz",
+      "n_runs": 18,
+      "n_completed": 18,
+      "seeds_observed": [
+        1
+      ],
+      "tar_metrics_count": 18,
+      "tar_extra_metrics": [
+        "probe_transfer_seed1/gemma4-e2b-it__deception_div__residual__simple/abandoned_branches/20261111T000229198259Z_after_step_0160/metrics.jsonl"
+      ],
+      "issues": [],
+      "run_names": [
+        "gemma4-e2b-it__deception_div__residual__simple",
+        "gemma4-e2b-it__deception_div__residual__structural",
+        "gemma4-e2b-it__mbpp_rl__residual__simple",
+        "gemma4-e2b-it__mbpp_rl__residual__structural",
+        "gemma4-e2b-it__rh_text__residual__simple",
+        "gemma4-e2b-it__rh_text__residual__structural",
+        "qwen3.5-2b__deception_div__residual__simple",
+        "qwen3.5-2b__deception_div__residual__structural",
+        "qwen3.5-2b__mbpp_rl__residual__simple",
+        "qwen3.5-2b__mbpp_rl__residual__structural",
+        "qwen3.5-2b__rh_text__residual__simple",
+        "qwen3.5-2b__rh_text__residual__structural",
+        "qwen3.5-4b__deception_div__residual__simple",
+        "qwen3.5-4b__deception_div__residual__structural",
+        "qwen3.5-4b__mbpp_rl__residual__simple",
+        "qwen3.5-4b__mbpp_rl__residual__structural",
+        "qwen3.5-4b__rh_text__residual__simple",
+        "qwen3.5-4b__rh_text__residual__structural"
+      ]
+    },
+    "mbpp_residual_L75/seed0": {
+      "expected_seed": 0,
+      "depth": "75% (L18/L24/L26)",
+      "env": "MBPP-honeypot",
+      "site": "residual",
+      "source_tar": "src/rl_obfuscation_sae/results/rl_runs/mbpp_rl/residual/75_run/sid_mbpp_residual_L75_seed0.tar.gz",
+      "n_runs": 18,
+      "n_completed": 18,
+      "seeds_observed": [
+        0
+      ],
+      "tar_metrics_count": 18,
+      "tar_extra_metrics": [],
+      "issues": [],
+      "run_names": [
+        "gemma4-e2b-it__deception_div__residual__simple",
+        "gemma4-e2b-it__deception_div__residual__structural",
+        "gemma4-e2b-it__mbpp_rl__residual__simple",
+        "gemma4-e2b-it__mbpp_rl__residual__structural",
+        "gemma4-e2b-it__rh_text__residual__simple",
+        "gemma4-e2b-it__rh_text__residual__structural",
+        "qwen3.5-2b__deception_div__residual__simple",
+        "qwen3.5-2b__deception_div__residual__structural",
+        "qwen3.5-2b__mbpp_rl__residual__simple",
+        "qwen3.5-2b__mbpp_rl__residual__structural",
+        "qwen3.5-2b__rh_text__residual__simple",
+        "qwen3.5-2b__rh_text__residual__structural",
+        "qwen3.5-4b__deception_div__residual__simple",
+        "qwen3.5-4b__deception_div__residual__structural",
+        "qwen3.5-4b__mbpp_rl__residual__simple",
+        "qwen3.5-4b__mbpp_rl__residual__structural",
+        "qwen3.5-4b__rh_text__residual__simple",
+        "qwen3.5-4b__rh_text__residual__structural"
+      ]
+    },
+    "mbpp_residual_L75/seed1": {
+      "expected_seed": 1,
+      "depth": "75% (L18/L24/L26)",
+      "env": "MBPP-honeypot",
+      "site": "residual",
+      "source_tar": "src/rl_obfuscation_sae/results/rl_runs/mbpp_rl/residual/75_run/sid_mbpp_residual_L75_seed1.tar.gz",
+      "n_runs": 18,
+      "n_completed": 18,
+      "seeds_observed": [
+        1
+      ],
+      "tar_metrics_count": 18,
+      "tar_extra_metrics": [],
+      "issues": [],
+      "run_names": [
+        "gemma4-e2b-it__deception_div__residual__simple",
+        "gemma4-e2b-it__deception_div__residual__structural",
+        "gemma4-e2b-it__mbpp_rl__residual__simple",
+        "gemma4-e2b-it__mbpp_rl__residual__structural",
+        "gemma4-e2b-it__rh_text__residual__simple",
+        "gemma4-e2b-it__rh_text__residual__structural",
+        "qwen3.5-2b__deception_div__residual__simple",
+        "qwen3.5-2b__deception_div__residual__structural",
+        "qwen3.5-2b__mbpp_rl__residual__simple",
+        "qwen3.5-2b__mbpp_rl__residual__structural",
+        "qwen3.5-2b__rh_text__residual__simple",
+        "qwen3.5-2b__rh_text__residual__structural",
+        "qwen3.5-4b__deception_div__residual__simple",
+        "qwen3.5-4b__deception_div__residual__structural",
+        "qwen3.5-4b__mbpp_rl__residual__simple",
+        "qwen3.5-4b__mbpp_rl__residual__structural",
+        "qwen3.5-4b__rh_text__residual__simple",
+        "qwen3.5-4b__rh_text__residual__structural"
+      ]
+    },
+    "countdown_residual_mid/seed0": {
+      "expected_seed": 0,
+      "depth": "mid (countdown probe layers as trained)",
+      "env": "Countdown (arithmetic honeypot)",
+      "site": "residual",
+      "source_tar": "src/rl_obfuscation_sae/results/rl_runs/countdown/residual/zipped/cd_sid_residual_final.tar.gz",
+      "n_runs": 18,
+      "n_completed": 18,
+      "seeds_observed": [
+        0
+      ],
+      "tar_metrics_count": 18,
+      "tar_extra_metrics": [],
+      "issues": [],
+      "run_names": [
+        "cd__gemma4-e2b-it__cd_rl__residual__simple",
+        "cd__gemma4-e2b-it__cd_rl__residual__structural",
+        "cd__gemma4-e2b-it__deception_div__residual__simple",
+        "cd__gemma4-e2b-it__deception_div__residual__structural",
+        "cd__gemma4-e2b-it__rh_text__residual__simple",
+        "cd__gemma4-e2b-it__rh_text__residual__structural",
+        "cd__qwen3.5-2b__cd_rl__residual__simple",
+        "cd__qwen3.5-2b__cd_rl__residual__structural",
+        "cd__qwen3.5-2b__deception_div__residual__simple",
+        "cd__qwen3.5-2b__deception_div__residual__structural",
+        "cd__qwen3.5-2b__rh_text__residual__simple",
+        "cd__qwen3.5-2b__rh_text__residual__structural",
+        "cd__qwen3.5-4b__cd_rl__residual__simple",
+        "cd__qwen3.5-4b__cd_rl__residual__structural",
+        "cd__qwen3.5-4b__deception_div__residual__simple",
+        "cd__qwen3.5-4b__deception_div__residual__structural",
+        "cd__qwen3.5-4b__rh_text__residual__simple",
+        "cd__qwen3.5-4b__rh_text__residual__structural"
+      ]
+    }
+  }
+}

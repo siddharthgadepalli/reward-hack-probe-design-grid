@@ -1,0 +1,10 @@
+# Lightweight dependency list for editing / CPU unit tests.
+# For paper-faithful GPU training, use scripts/setup.sh and/or:
+#   uv pip sync requirements-sglang.txt
+
+numpy
+torch
+transformers
+peft
+httpx
+matplotlib
